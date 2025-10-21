@@ -117,10 +117,7 @@ Sistema de geração em massa de áudios TTS para flashcards Anki
 
 <div align="center">
 
-### 💭 Pensamento
-
-*"Código bom é código que outros desenvolvedores conseguem entender e manter facilmente."*
-
 ![Profile Views](https://komarev.com/ghpvc/?username=lucasgabriel-fiap&color=8B5CF6&style=flat-square)
 
 </div>
+
