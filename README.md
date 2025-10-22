@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou o Lucas Gabriel
+# Olá! Eu sou o Lucas Gabriel
 
 <div align="center">
   
@@ -8,18 +8,18 @@
 
 ---
 
-## 🎓 Sobre Mim
+## Sobre Mim
 
-- 🎓 **Análise e Desenvolvimento de Sistemas (ADS)** pela **FIAP**
-- 💻 Desenvolvedor com foco em **soluções web** e **automação**
-- 🐍 Experiência em **Python** (async, APIs, processamento de dados)
-- 🔥 **JavaScript/Firebase** para aplicações em tempo real
-- 🚀 Apaixonado por otimização e performance
-- 🎮 Desenvolvendo sistemas para **RPG de mesa** e **ferramentas educacionais**
+- **Análise e Desenvolvimento de Sistemas (ADS)** pela **FIAP**
+- Desenvolvedor com foco em **soluções web** e **automação**
+- Experiência em **Python** (async, APIs, processamento de dados)
+- **JavaScript/Firebase** para aplicações em tempo real
+- Apaixonado por otimização e performance
+- Desenvolvendo sistemas para **RPG de mesa** e **ferramentas educacionais**
 
 ---
 
-## 🛠️ Stack Tecnológica
+## Stack Tecnológica
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -39,38 +39,38 @@
 
 ---
 
-## 🎯 Projetos em Destaque
+## Projetos em Destaque
 
-### ⚔️ [Lendas e Relíquias - Sistema de Fichas Digitais](https://github.com/lucasgabriel-fiap/lendas-reliquias-rpg)
+### [Lendas e Relíquias - Sistema de Fichas Digitais](https://github.com/lucasgabriel-fiap/lendas-reliquias-rpg)
 Sistema web completo para gerenciamento de personagens de RPG com tempo real
 
 **Destaques:**
-- 🔐 Autenticação Firebase com sistema de roles (Jogador/Mestre)
-- ☁️ Auto-save em tempo real com Firestore
-- 👑 Painel do mestre com monitoramento live de todos jogadores
-- 🎲 Sistema completo de classes, atributos e progressão
-- 📊 Detecção de anomalias e histórico de mudanças
-- 🎨 Interface responsiva e moderna
+- Autenticação Firebase com sistema de roles (Jogador/Mestre)
+- Auto-save em tempo real com Firestore
+- Painel do mestre com monitoramento live de todos jogadores
+- Sistema completo de classes, atributos e progressão
+- Detecção de anomalias e histórico de mudanças
+- Interface responsiva e moderna
 
 **Tech:** HTML5, CSS3, Vanilla JS, Firebase (Auth + Firestore + Hosting)
 
 ---
 
-### 🎙️ Anki TTS Generator (Python)
+### Anki TTS Generator (Python)
 Sistema de geração em massa de áudios TTS para flashcards Anki
 
 **Destaques:**
-- ⚡ Processamento assíncrono de alta performance (100+ áudios/s)
-- 🔄 Retry automático e rotação de vozes para 100% de sucesso
-- 🧮 Conversão inteligente LaTeX/MathML → Fala em português
-- 📊 Integração com AnkiConnect API
-- 🎯 Suporte a 7 classes de RPG com cálculos automáticos
+- Processamento assíncrono de alta performance (100+ áudios/s)
+- Retry automático e rotação de vozes para 100% de sucesso
+- Conversão inteligente LaTeX/MathML → Fala em português
+- Integração com AnkiConnect API
+- Suporte a 7 classes de RPG com cálculos automáticos
 
 **Tech:** Python 3.11+, asyncio, aiohttp, edge-tts, regex avançado
 
 ---
 
-## 📊 Estatísticas GitHub
+## Estatísticas GitHub
 
 <div align="center">
   
@@ -82,28 +82,28 @@ Sistema de geração em massa de áudios TTS para flashcards Anki
 
 ---
 
-## 💡 Áreas de Interesse
+## Áreas de Interesse
 
-- 🔥 **Aplicações Real-time** com Firebase/WebSockets
-- 🐍 **Python Async** para alta performance
-- 🎮 **Gamificação** e sistemas interativos
-- 📚 **Ferramentas Educacionais** e automação de estudos
-- 🚀 **Otimização** de performance e escalabilidade
-- 🧪 **Processamento de dados** (LaTeX, MathML, Markdown)
-
----
-
-## 🌱 Atualmente
-
-- 🔭 Desenvolvendo sistemas web com Firebase
-- 🌱 Aprofundando em **async Python** e **otimização**
-- 🎮 Criando ferramentas para RPG de mesa
-- 📖 Estudando **WebSockets** e **real-time databases**
-- 💡 Explorando **AI/ML** aplicado a educação
+- **Aplicações Real-time** com Firebase/WebSockets
+- **Python Async** para alta performance
+- **Gamificação** e sistemas interativos
+- **Ferramentas Educacionais** e automação de estudos
+- **Otimização** de performance e escalabilidade
+- **Processamento de dados** (LaTeX, MathML, Markdown)
 
 ---
 
-## 📫 Contato
+## Atualmente
+
+- Desenvolvendo sistemas web com Firebase
+- Aprofundando em **async Python** e **otimização**
+- Criando ferramentas para RPG de mesa
+- Estudando **WebSockets** e **real-time databases**
+- Explorando **AI/ML** aplicado a educação
+
+---
+
+## Contato
 
 <div align="center">
 
@@ -120,5 +120,3 @@ Sistema de geração em massa de áudios TTS para flashcards Anki
 ![Profile Views](https://komarev.com/ghpvc/?username=lucasgabriel-fiap&color=8B5CF6&style=flat-square)
 
 </div>
-
-
